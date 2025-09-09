@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "68c7",
+      "title": "React",
+      "description": "Develop a HomePage",
+      "status": "To Do",
+      "priority": "Low",
+      "dueDate": "2025-09-12",
+      "assignedTo": "Praveen"
+    },
+    {
+      "id": "14b5",
+      "title": "Angular",
+      "description": "Landing page",
+      "status": "Completed",
+      "priority": "Medium",
+      "dueDate": "2025-09-11",
+      "assignedTo": "User2"
+    },
+    {
+      "id": "5401",
+      "title": "Angular",
+      "description": "Create a Form",
+      "status": "To Do",
+      "priority": "Medium",
+      "dueDate": "2025-09-12",
+      "assignedTo": "User2"
+    },
+    {
+      "id": "2150",
+      "title": "HTML",
+      "description": "create a static page",
+      "status": "To Do",
+      "priority": "Medium",
+      "dueDate": "2025-09-19",
+      "assignedTo": "User3"
+    }
+  ]
+}
